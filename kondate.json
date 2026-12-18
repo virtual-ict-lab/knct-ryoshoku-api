@@ -4,6 +4,828 @@
     {
       "schemaVersion": 1,
       "engine": "PP-OCRv6-medium",
+      "sourceSha256": "6a9f35ce600d3b90afd5e721a8ceecae23abb0529e64b982b96a960b5f2aa669",
+      "fetchedAt": "2026-12-18T21:13:08.233Z",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-25",
+      "days": [
+        {
+          "date": "2026-12-21",
+          "breakfast": {
+            "rawText": "[ A]\nごはん\n[B]\nパン\nジャム・マーガリン\n[ 共通料理]\n切こぶの煮物\nミートボール\n野菜サラダ\n味噌汁\n牛乳(200ml)",
+            "text": "[ A]\nごはん\n[B]\nパン\nジャム・マーガリン\n[ 共通料理]\n切こぶの煮物\nミートボール\n野菜サラダ\n味噌汁\n牛乳(200ml)",
+            "warnings": [],
+            "lines": [
+              {
+                "text": "[ A]",
+                "rawText": "[ A]",
+                "confidence": 0.85242,
+                "included": true
+              },
+              {
+                "text": "ごはん",
+                "rawText": "ごはん",
+                "confidence": 0.99859,
+                "included": true
+              },
+              {
+                "text": "[B]",
+                "rawText": "[B]",
+                "confidence": 0.98751,
+                "included": true
+              },
+              {
+                "text": "パン",
+                "rawText": "パン",
+                "confidence": 0.99572,
+                "included": true
+              },
+              {
+                "text": "ジャム・マーガリン",
+                "rawText": "ジャム・マーガリン",
+                "confidence": 0.99556,
+                "included": true
+              },
+              {
+                "text": "[ 共通料理]",
+                "rawText": "[ 共通料理]",
+                "confidence": 0.91161,
+                "included": true
+              },
+              {
+                "text": "切こぶの煮物",
+                "rawText": "切こぶの煮物",
+                "confidence": 0.97657,
+                "included": true
+              },
+              {
+                "text": "ミートボール",
+                "rawText": "ミートボール",
+                "confidence": 0.98918,
+                "included": true
+              },
+              {
+                "text": "野菜サラダ",
+                "rawText": "野菜サラダ",
+                "confidence": 0.9996,
+                "included": true
+              },
+              {
+                "text": "味噌汁",
+                "rawText": "味噌汁",
+                "confidence": 0.99452,
+                "included": true
+              },
+              {
+                "text": "牛乳(200ml)",
+                "rawText": "牛乳(200ml)",
+                "confidence": 0.93545,
+                "included": true
+              }
+            ],
+            "issues": []
+          },
+          "lunch": {
+            "rawText": "つ\n分",
+            "text": "分",
+            "warnings": [
+              "低信頼度のため表示省略 (0.34): つ",
+              "OCR要確認 (0.51): 分"
+            ],
+            "lines": [
+              {
+                "text": "つ",
+                "rawText": "つ",
+                "confidence": 0.33614,
+                "included": false
+              },
+              {
+                "text": "分",
+                "rawText": "分",
+                "confidence": 0.50519,
+                "included": true
+              }
+            ],
+            "issues": [
+              {
+                "code": "low_confidence",
+                "lineIndex": 0,
+                "confidence": 0.33614
+              },
+              {
+                "code": "needs_review",
+                "lineIndex": 1,
+                "confidence": 0.50519
+              }
+            ]
+          },
+          "dinner": {
+            "rawText": "鮭のヤシニョム焼き\n[B]\n白身魚のフリッター\n共通料理\n麦ごはん\nつけあわせ\nほうれん草とろろかけ\n具だくさん汁",
+            "text": "鮭のヤシニョム焼き\n[B]\n白身魚のフリッター\n共通料理\n麦ごはん\nつけあわせ\nほうれん草とろろかけ\n具だくさん汁",
+            "warnings": [],
+            "lines": [
+              {
+                "text": "鮭のヤシニョム焼き",
+                "rawText": "鮭のヤシニョム焼き",
+                "confidence": 0.96823,
+                "included": true
+              },
+              {
+                "text": "[B]",
+                "rawText": "[B]",
+                "confidence": 0.97497,
+                "included": true
+              },
+              {
+                "text": "白身魚のフリッター",
+                "rawText": "白身魚のフリッター",
+                "confidence": 0.99926,
+                "included": true
+              },
+              {
+                "text": "共通料理",
+                "rawText": "共通料理",
+                "confidence": 0.99991,
+                "included": true
+              },
+              {
+                "text": "麦ごはん",
+                "rawText": "麦ごはん",
+                "confidence": 0.99972,
+                "included": true
+              },
+              {
+                "text": "つけあわせ",
+                "rawText": "つけあわせ",
+                "confidence": 0.99906,
+                "included": true
+              },
+              {
+                "text": "ほうれん草とろろかけ",
+                "rawText": "ほうれん草とろろかけ",
+                "confidence": 0.99952,
+                "included": true
+              },
+              {
+                "text": "具だくさん汁",
+                "rawText": "具だくさん汁",
+                "confidence": 0.99792,
+                "included": true
+              }
+            ],
+            "issues": []
+          }
+        },
+        {
+          "date": "2026-12-22",
+          "breakfast": {
+            "rawText": "[ A]\nごはん\n[ B ]\nパン\nジャム・マーガリン\n[ 共通料理]\n白菜のミルク煮\nミニオムレツ\n野菜サラダ\n味噌汁\n牛乳(200ml)",
+            "text": "[ A]\nごはん\n[ B ]\nパン\nジャム・マーガリン\n[ 共通料理]\n白菜のミルク煮\nミニオムレツ\n野菜サラダ\n味噌汁\n牛乳(200ml)",
+            "warnings": [
+              "OCR要確認 (0.82): [ B ]"
+            ],
+            "lines": [
+              {
+                "text": "[ A]",
+                "rawText": "[ A]",
+                "confidence": 0.85242,
+                "included": true
+              },
+              {
+                "text": "ごはん",
+                "rawText": "ごはん",
+                "confidence": 0.99781,
+                "included": true
+              },
+              {
+                "text": "[ B ]",
+                "rawText": "[ B ]",
+                "confidence": 0.82389,
+                "included": true
+              },
+              {
+                "text": "パン",
+                "rawText": "パン",
+                "confidence": 0.89465,
+                "included": true
+              },
+              {
+                "text": "ジャム・マーガリン",
+                "rawText": "ジャム・マーガリン",
+                "confidence": 0.99556,
+                "included": true
+              },
+              {
+                "text": "[ 共通料理]",
+                "rawText": "[ 共通料理]",
+                "confidence": 0.9784,
+                "included": true
+              },
+              {
+                "text": "白菜のミルク煮",
+                "rawText": "白菜のミルク煮",
+                "confidence": 0.99952,
+                "included": true
+              },
+              {
+                "text": "ミニオムレツ",
+                "rawText": "ミニオムレツ",
+                "confidence": 0.99438,
+                "included": true
+              },
+              {
+                "text": "野菜サラダ",
+                "rawText": "野菜サラダ",
+                "confidence": 0.99916,
+                "included": true
+              },
+              {
+                "text": "味噌汁",
+                "rawText": "味噌汁",
+                "confidence": 0.99645,
+                "included": true
+              },
+              {
+                "text": "牛乳(200ml)",
+                "rawText": "牛乳(200ml)",
+                "confidence": 0.93299,
+                "included": true
+              }
+            ],
+            "issues": [
+              {
+                "code": "needs_review",
+                "lineIndex": 2,
+                "confidence": 0.82389
+              }
+            ]
+          },
+          "lunch": {
+            "rawText": "麻婆麺\nはん\n恭\n券\nみかん",
+            "text": "麻婆麺\nはん\nみかん",
+            "warnings": [
+              "低信頼度のため表示省略 (0.42): 恭",
+              "低信頼度のため表示省略 (0.44): 券"
+            ],
+            "lines": [
+              {
+                "text": "麻婆麺",
+                "rawText": "麻婆麺",
+                "confidence": 0.99794,
+                "included": true
+              },
+              {
+                "text": "はん",
+                "rawText": "はん",
+                "confidence": 0.97652,
+                "included": true
+              },
+              {
+                "text": "恭",
+                "rawText": "恭",
+                "confidence": 0.41901,
+                "included": false
+              },
+              {
+                "text": "券",
+                "rawText": "券",
+                "confidence": 0.4429,
+                "included": false
+              },
+              {
+                "text": "みかん",
+                "rawText": "みかん",
+                "confidence": 0.9973,
+                "included": true
+              }
+            ],
+            "issues": [
+              {
+                "code": "low_confidence",
+                "lineIndex": 2,
+                "confidence": 0.41901
+              },
+              {
+                "code": "low_confidence",
+                "lineIndex": 3,
+                "confidence": 0.4429
+              }
+            ]
+          },
+          "dinner": {
+            "rawText": "ごはん\nかつとじ煮\n大根と水菜サラダ\n味噌汁",
+            "text": "ごはん\nかつとじ煮\n大根と水菜サラダ\n味噌汁",
+            "warnings": [],
+            "lines": [
+              {
+                "text": "ごはん",
+                "rawText": "ごはん",
+                "confidence": 0.98747,
+                "included": true
+              },
+              {
+                "text": "かつとじ煮",
+                "rawText": "かつとじ煮",
+                "confidence": 0.95892,
+                "included": true
+              },
+              {
+                "text": "大根と水菜サラダ",
+                "rawText": "大根と水菜サラダ",
+                "confidence": 0.99881,
+                "included": true
+              },
+              {
+                "text": "味噌汁",
+                "rawText": "味噌汁",
+                "confidence": 0.9884,
+                "included": true
+              }
+            ],
+            "issues": []
+          }
+        },
+        {
+          "date": "2026-12-23",
+          "breakfast": {
+            "rawText": "[ A]\nごはん\n1\n[ B ]\nパン\nジャム・マーガリン\n[ 共通料理]\n大根のきんびら\n揚げシューマイ\n野菜サラダ\n味噌汁\n牛乳(200ml)",
+            "text": "[ A]\nごはん\n[ B ]\nパン\nジャム・マーガリン\n[ 共通料理]\n大根のきんびら\n揚げシューマイ\n野菜サラダ\n味噌汁\n牛乳(200ml)",
+            "warnings": [
+              "低信頼度のため表示省略 (0.17): 1",
+              "OCR要確認 (0.84): [ B ]"
+            ],
+            "lines": [
+              {
+                "text": "[ A]",
+                "rawText": "[ A]",
+                "confidence": 0.85511,
+                "included": true
+              },
+              {
+                "text": "ごはん",
+                "rawText": "ごはん",
+                "confidence": 0.99917,
+                "included": true
+              },
+              {
+                "text": "1",
+                "rawText": "1",
+                "confidence": 0.17375,
+                "included": false
+              },
+              {
+                "text": "[ B ]",
+                "rawText": "[ B ]",
+                "confidence": 0.8448,
+                "included": true
+              },
+              {
+                "text": "パン",
+                "rawText": "パン",
+                "confidence": 0.9962,
+                "included": true
+              },
+              {
+                "text": "ジャム・マーガリン",
+                "rawText": "ジャム・マーガリン",
+                "confidence": 0.99695,
+                "included": true
+              },
+              {
+                "text": "[ 共通料理]",
+                "rawText": "[ 共通料理]",
+                "confidence": 0.8998,
+                "included": true
+              },
+              {
+                "text": "大根のきんびら",
+                "rawText": "大根のきんびら",
+                "confidence": 0.9409,
+                "included": true
+              },
+              {
+                "text": "揚げシューマイ",
+                "rawText": "揚げシューマイ",
+                "confidence": 0.98752,
+                "included": true
+              },
+              {
+                "text": "野菜サラダ",
+                "rawText": "野菜サラダ",
+                "confidence": 0.9997,
+                "included": true
+              },
+              {
+                "text": "味噌汁",
+                "rawText": "味噌汁",
+                "confidence": 0.99744,
+                "included": true
+              },
+              {
+                "text": "牛乳(200ml)",
+                "rawText": "牛乳(200ml)",
+                "confidence": 0.9463,
+                "included": true
+              }
+            ],
+            "issues": [
+              {
+                "code": "low_confidence",
+                "lineIndex": 2,
+                "confidence": 0.17375
+              },
+              {
+                "code": "needs_review",
+                "lineIndex": 3,
+                "confidence": 0.8448
+              }
+            ]
+          },
+          "lunch": {
+            "rawText": "かぼちゃチキンカレー",
+            "text": "かぼちゃチキンカレー",
+            "warnings": [],
+            "lines": [
+              {
+                "text": "かぼちゃチキンカレー",
+                "rawText": "かぼちゃチキンカレー",
+                "confidence": 0.99436,
+                "included": true
+              }
+            ],
+            "issues": []
+          },
+          "dinner": {
+            "rawText": "ごはん\nビックローストチキン\nマッシュポテト\nカリカリベーコンサラダ\nオニオンコンソメスープ\ndhretnas\nTREy",
+            "text": "ごはん\nビックローストチキン\nマッシュポテト\nカリカリベーコンサラダ\nオニオンコンソメスープ\ndhretnas\nTREy",
+            "warnings": [
+              "OCR要確認 (0.65): dhretnas",
+              "OCR要確認 (0.54): TREy"
+            ],
+            "lines": [
+              {
+                "text": "ごはん",
+                "rawText": "ごはん",
+                "confidence": 0.99916,
+                "included": true
+              },
+              {
+                "text": "ビックローストチキン",
+                "rawText": "ビックローストチキン",
+                "confidence": 0.99961,
+                "included": true
+              },
+              {
+                "text": "マッシュポテト",
+                "rawText": "マッシュポテト",
+                "confidence": 0.99915,
+                "included": true
+              },
+              {
+                "text": "カリカリベーコンサラダ",
+                "rawText": "カリカリベーコンサラダ",
+                "confidence": 0.99941,
+                "included": true
+              },
+              {
+                "text": "オニオンコンソメスープ",
+                "rawText": "オニオンコンソメスープ",
+                "confidence": 0.99827,
+                "included": true
+              },
+              {
+                "text": "dhretnas",
+                "rawText": "dhretnas",
+                "confidence": 0.64663,
+                "included": true
+              },
+              {
+                "text": "TREy",
+                "rawText": "TREy",
+                "confidence": 0.54131,
+                "included": true
+              }
+            ],
+            "issues": [
+              {
+                "code": "needs_review",
+                "lineIndex": 5,
+                "confidence": 0.64663
+              },
+              {
+                "code": "needs_review",
+                "lineIndex": 6,
+                "confidence": 0.54131
+              }
+            ]
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "breakfast": {
+            "rawText": "[ A]\nごはん\n[B ]\nパン\nジャム・マーガリン\n[ 共通料理]\nマカロニチーズ\nウインナー\n野菜サラダ\n味噌汁\n牛乳(200ml)",
+            "text": "[ A]\nごはん\n[B ]\nパン\nジャム・マーガリン\n[ 共通料理]\nマカロニチーズ\nウインナー\n野菜サラダ\n味噌汁\n牛乳(200ml)",
+            "warnings": [],
+            "lines": [
+              {
+                "text": "[ A]",
+                "rawText": "[ A]",
+                "confidence": 0.85511,
+                "included": true
+              },
+              {
+                "text": "ごはん",
+                "rawText": "ごはん",
+                "confidence": 0.99856,
+                "included": true
+              },
+              {
+                "text": "[B ]",
+                "rawText": "[B ]",
+                "confidence": 0.88542,
+                "included": true
+              },
+              {
+                "text": "パン",
+                "rawText": "パン",
+                "confidence": 0.9962,
+                "included": true
+              },
+              {
+                "text": "ジャム・マーガリン",
+                "rawText": "ジャム・マーガリン",
+                "confidence": 0.99556,
+                "included": true
+              },
+              {
+                "text": "[ 共通料理]",
+                "rawText": "[ 共通料理]",
+                "confidence": 0.91886,
+                "included": true
+              },
+              {
+                "text": "マカロニチーズ",
+                "rawText": "マカロニチーズ",
+                "confidence": 0.99953,
+                "included": true
+              },
+              {
+                "text": "ウインナー",
+                "rawText": "ウインナー",
+                "confidence": 0.99648,
+                "included": true
+              },
+              {
+                "text": "野菜サラダ",
+                "rawText": "野菜サラダ",
+                "confidence": 0.9988,
+                "included": true
+              },
+              {
+                "text": "味噌汁",
+                "rawText": "味噌汁",
+                "confidence": 0.99645,
+                "included": true
+              },
+              {
+                "text": "牛乳(200ml)",
+                "rawText": "牛乳(200ml)",
+                "confidence": 0.9463,
+                "included": true
+              }
+            ],
+            "issues": []
+          },
+          "lunch": {
+            "rawText": "たぬきそば\nちらし寿司\nほうれん草のしらす和え\nオレンジ",
+            "text": "たぬきそば\nちらし寿司\nほうれん草のしらす和え\nオレンジ",
+            "warnings": [],
+            "lines": [
+              {
+                "text": "たぬきそば",
+                "rawText": "たぬきそば",
+                "confidence": 0.9952,
+                "included": true
+              },
+              {
+                "text": "ちらし寿司",
+                "rawText": "ちらし寿司",
+                "confidence": 0.99968,
+                "included": true
+              },
+              {
+                "text": "ほうれん草のしらす和え",
+                "rawText": "ほうれん草のしらす和え",
+                "confidence": 0.97875,
+                "included": true
+              },
+              {
+                "text": "オレンジ",
+                "rawText": "オレンジ",
+                "confidence": 0.99025,
+                "included": true
+              }
+            ],
+            "issues": []
+          },
+          "dinner": {
+            "rawText": "の幽庵焼き\nつけ合わせ\n明太ごぼうサラダ\n味噌汁",
+            "text": "の幽庵焼き\nつけ合わせ\n明太ごぼうサラダ\n味噌汁",
+            "warnings": [
+              "OCR要確認 (0.85): 味噌汁"
+            ],
+            "lines": [
+              {
+                "text": "の幽庵焼き",
+                "rawText": "の幽庵焼き",
+                "confidence": 0.99851,
+                "included": true
+              },
+              {
+                "text": "つけ合わせ",
+                "rawText": "つけ合わせ",
+                "confidence": 0.99919,
+                "included": true
+              },
+              {
+                "text": "明太ごぼうサラダ",
+                "rawText": "明太ごぼうサラダ",
+                "confidence": 0.99044,
+                "included": true
+              },
+              {
+                "text": "味噌汁",
+                "rawText": "味噌汁",
+                "confidence": 0.8497,
+                "included": true
+              }
+            ],
+            "issues": [
+              {
+                "code": "needs_review",
+                "lineIndex": 3,
+                "confidence": 0.8497
+              }
+            ]
+          }
+        },
+        {
+          "date": "2026-12-25",
+          "breakfast": {
+            "rawText": "[ A]\nごはん\n[ B ]\nパン\nジャム・マーガリン\n[共通料理]\nビーフン炒め\n厚焼き卵\n野菜サラダ\n味噌汁\n牛乳(200ml)",
+            "text": "[ A]\nごはん\n[ B ]\nパン\nジャム・マーガリン\n[共通料理]\nビーフン炒め\n厚焼き卵\n野菜サラダ\n味噌汁\n牛乳(200ml)",
+            "warnings": [
+              "OCR要確認 (0.85): [ A]",
+              "OCR要確認 (0.80): [ B ]"
+            ],
+            "lines": [
+              {
+                "text": "[ A]",
+                "rawText": "[ A]",
+                "confidence": 0.8456,
+                "included": true
+              },
+              {
+                "text": "ごはん",
+                "rawText": "ごはん",
+                "confidence": 0.99846,
+                "included": true
+              },
+              {
+                "text": "[ B ]",
+                "rawText": "[ B ]",
+                "confidence": 0.8044,
+                "included": true
+              },
+              {
+                "text": "パン",
+                "rawText": "パン",
+                "confidence": 0.9962,
+                "included": true
+              },
+              {
+                "text": "ジャム・マーガリン",
+                "rawText": "ジャム・マーガリン",
+                "confidence": 0.99637,
+                "included": true
+              },
+              {
+                "text": "[共通料理]",
+                "rawText": "[共通料理]",
+                "confidence": 0.96698,
+                "included": true
+              },
+              {
+                "text": "ビーフン炒め",
+                "rawText": "ビーフン炒め",
+                "confidence": 0.94721,
+                "included": true
+              },
+              {
+                "text": "厚焼き卵",
+                "rawText": "厚焼き卵",
+                "confidence": 0.99645,
+                "included": true
+              },
+              {
+                "text": "野菜サラダ",
+                "rawText": "野菜サラダ",
+                "confidence": 0.9991,
+                "included": true
+              },
+              {
+                "text": "味噌汁",
+                "rawText": "味噌汁",
+                "confidence": 0.99531,
+                "included": true
+              },
+              {
+                "text": "牛乳(200ml)",
+                "rawText": "牛乳(200ml)",
+                "confidence": 0.94068,
+                "included": true
+              }
+            ],
+            "issues": [
+              {
+                "code": "needs_review",
+                "lineIndex": 0,
+                "confidence": 0.8456
+              },
+              {
+                "code": "needs_review",
+                "lineIndex": 2,
+                "confidence": 0.8044
+              }
+            ]
+          },
+          "lunch": {
+            "rawText": "チ\nヨ",
+            "text": "チ\nヨ",
+            "warnings": [],
+            "lines": [
+              {
+                "text": "チ",
+                "rawText": "チ",
+                "confidence": 0.92468,
+                "included": true
+              },
+              {
+                "text": "ヨ",
+                "rawText": "ヨ",
+                "confidence": 0.86524,
+                "included": true
+              }
+            ],
+            "issues": []
+          },
+          "dinner": {
+            "rawText": "ごはん\n豚肉の野菜炒め\nピーナツ和え\n味噌汁",
+            "text": "ごはん\n豚肉の野菜炒め\nピーナツ和え\n味噌汁",
+            "warnings": [],
+            "lines": [
+              {
+                "text": "ごはん",
+                "rawText": "ごはん",
+                "confidence": 0.9775,
+                "included": true
+              },
+              {
+                "text": "豚肉の野菜炒め",
+                "rawText": "豚肉の野菜炒め",
+                "confidence": 0.99956,
+                "included": true
+              },
+              {
+                "text": "ピーナツ和え",
+                "rawText": "ピーナツ和え",
+                "confidence": 0.98929,
+                "included": true
+              },
+              {
+                "text": "味噌汁",
+                "rawText": "味噌汁",
+                "confidence": 0.99704,
+                "included": true
+              }
+            ],
+            "issues": []
+          }
+        }
+      ],
+      "warnings": [
+        "2026-12-21 lunch: 2行の認識を確認してください",
+        "2026-12-22 breakfast: 1行の認識を確認してください",
+        "2026-12-22 lunch: 2行の認識を確認してください",
+        "2026-12-23 breakfast: 2行の認識を確認してください",
+        "2026-12-23 dinner: 2行の認識を確認してください",
+        "2026-12-24 dinner: 1行の認識を確認してください",
+        "2026-12-25 breakfast: 2行の認識を確認してください"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "engine": "PP-OCRv6-medium",
       "sourceSha256": "88d54c6dde729ecf3a07b99141dfe6c1e7da378156a28baba9db07de1b6ab9f4",
       "fetchedAt": "2026-12-12T08:50:19.881Z",
       "startDate": "2026-12-14",
@@ -15931,7 +16753,7 @@
     }
   ],
   "sourceUrl": "https://www.kagawa-nct.ac.jp/dormitoryE/kondate.pdf",
-  "publishedForDate": "2026-12-18",
+  "publishedForDate": "2026-12-19",
   "current": {
     "startDate": "2026-12-14",
     "endDate": "2026-12-20",
@@ -15939,5 +16761,11 @@
     "pdf": "archive/2026/0015_2026-12-14_2026-12-20.pdf",
     "json": "archive/2026/0015_2026-12-14_2026-12-20.json"
   },
-  "upcoming": null
+  "upcoming": {
+    "startDate": "2026-12-21",
+    "endDate": "2026-12-25",
+    "sourceSha256": "6a9f35ce600d3b90afd5e721a8ceecae23abb0529e64b982b96a960b5f2aa669",
+    "pdf": "archive/2026/0016_2026-12-21_2026-12-25.pdf",
+    "json": "archive/2026/0016_2026-12-21_2026-12-25.json"
+  }
 }
