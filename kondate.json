@@ -16753,19 +16753,13 @@
     }
   ],
   "sourceUrl": "https://www.kagawa-nct.ac.jp/dormitoryE/kondate.pdf",
-  "publishedForDate": "2026-12-20",
+  "publishedForDate": "2026-12-21",
   "current": {
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-20",
-    "sourceSha256": "88d54c6dde729ecf3a07b99141dfe6c1e7da378156a28baba9db07de1b6ab9f4",
-    "pdf": "archive/2026/0015_2026-12-14_2026-12-20.pdf",
-    "json": "archive/2026/0015_2026-12-14_2026-12-20.json"
-  },
-  "upcoming": {
     "startDate": "2026-12-21",
     "endDate": "2026-12-25",
     "sourceSha256": "6a9f35ce600d3b90afd5e721a8ceecae23abb0529e64b982b96a960b5f2aa669",
     "pdf": "archive/2026/0016_2026-12-21_2026-12-25.pdf",
     "json": "archive/2026/0016_2026-12-21_2026-12-25.json"
-  }
+  },
+  "upcoming": null
 }
