@@ -88,7 +88,8 @@
             "lineIndex": 0,
             "confidence": 0.84538
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0002_2026-07-06_2026-07-12/2026-07-06-breakfast.png"
       },
       "lunch": {
         "rawText": "冷やしそうめん\nミニち\nらし\nハムカツ\nわらびもち",
@@ -311,7 +312,8 @@
             "lineIndex": 3,
             "confidence": 0.10814
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0002_2026-07-06_2026-07-12/2026-07-07-lunch.png"
       },
       "dinner": {
         "rawText": "ごはん\nヒレカツおろしポン酢\nつけあわせ\nおくらの梅マヨサラダ\n味噌汁",
@@ -434,7 +436,8 @@
             "lineIndex": 0,
             "confidence": 0.83495
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0002_2026-07-06_2026-07-12/2026-07-08-breakfast.png"
       },
       "lunch": {
         "rawText": "担々野菜ラーメン\n混ぜごはん\nイカゲン\nバニラババロア",
@@ -536,7 +539,8 @@
             "lineIndex": 0,
             "confidence": 0.83018
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0002_2026-07-06_2026-07-12/2026-07-08-dinner.png"
       }
     },
     {
@@ -621,7 +625,8 @@
             "lineIndex": 0,
             "confidence": 0.83495
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0002_2026-07-06_2026-07-12/2026-07-09-breakfast.png"
       },
       "lunch": {
         "rawText": "天津飯\n野菜の甘酢和え\n中華スープ",
@@ -959,7 +964,8 @@
             "lineIndex": 3,
             "confidence": 0.49865
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0002_2026-07-06_2026-07-12/2026-07-11-breakfast.png"
       },
       "lunch": {
         "rawText": "他人丼\n胡瓜の酢の物\n味噌汁\nデザート",
@@ -1108,7 +1114,8 @@
             "lineIndex": 0,
             "confidence": 0.80472
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0002_2026-07-06_2026-07-12/2026-07-12-breakfast.png"
       },
       "lunch": {
         "rawText": "ごはん\n豚肉の生姜炒め\nいんげんの白和え\n味噌汁",

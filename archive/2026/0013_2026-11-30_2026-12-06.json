@@ -88,7 +88,8 @@
             "lineIndex": 0,
             "confidence": 0.8362
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0013_2026-11-30_2026-12-06/2026-11-30-breakfast.png"
       },
       "lunch": {
         "rawText": "サンラータン麺\nごはん\nメンチカツ\nキウイ",
@@ -172,7 +173,8 @@
             "lineIndex": 2,
             "confidence": 0.53788
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0013_2026-11-30_2026-12-06/2026-11-30-dinner.png"
       }
     },
     {
@@ -480,7 +482,8 @@
             "lineIndex": 1,
             "confidence": 0.48536
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0013_2026-11-30_2026-12-06/2026-12-02-dinner.png"
       }
     },
     {
@@ -571,7 +574,8 @@
             "lineIndex": 10,
             "confidence": 0.25457
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0013_2026-11-30_2026-12-06/2026-12-03-breakfast.png"
       },
       "lunch": {
         "rawText": "五目チャーハン\nチョレギ風サラダ\nもすくスープ\n2\n卷\n0\nバニラババロア",
@@ -641,7 +645,8 @@
             "lineIndex": 5,
             "confidence": 0.58458
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0013_2026-11-30_2026-12-06/2026-12-03-lunch.png"
       },
       "dinner": {
         "rawText": "ごはん\nハンバーグパンプキンシチュー\nキャベツとみかんのサラダ\nミニドック",
@@ -758,7 +763,8 @@
             "lineIndex": 0,
             "confidence": 0.83873
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0013_2026-11-30_2026-12-06/2026-12-04-breakfast.png"
       },
       "lunch": {
         "rawText": "ナポリタン\nガーリックトースト\nマセドアンサラダ\nコーヒーゼリー",
@@ -913,7 +919,8 @@
             "lineIndex": 10,
             "confidence": 0.13167
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0013_2026-11-30_2026-12-06/2026-12-05-breakfast.png"
       },
       "lunch": {
         "rawText": "ごはん\nチーズダッカルビ\nイカのマリネ\n豆乳スープ",
@@ -1130,7 +1137,8 @@
             "lineIndex": 6,
             "confidence": 0.39568
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0013_2026-11-30_2026-12-06/2026-12-06-lunch.png"
       },
       "dinner": {
         "rawText": "ごはん\n券\n水炊き風\nRx\n卷\n水菜の塩昆布サラダ\nはんペんチーズフライ",
@@ -1200,7 +1208,8 @@
             "lineIndex": 4,
             "confidence": 0.10224
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0013_2026-11-30_2026-12-06/2026-12-06-dinner.png"
       }
     }
   ],

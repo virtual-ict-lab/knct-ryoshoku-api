@@ -21,7 +21,8 @@
             "lineIndex": null,
             "confidence": null
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0005_2026-07-27_2026-08-02/2026-09-30-breakfast.png"
       },
       "lunch": {
         "rawText": "RM",
@@ -43,7 +44,8 @@
             "lineIndex": 0,
             "confidence": 0.29585
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0005_2026-07-27_2026-08-02/2026-09-30-lunch.png"
       },
       "dinner": {
         "rawText": "ごはん\n牛肉とかぼちゃの甘辛炒め\nキャベツのレモン和え\n味噌汁",
@@ -160,7 +162,8 @@
             "lineIndex": 2,
             "confidence": 0.83228
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0005_2026-07-27_2026-08-02/2026-10-01-breakfast.png"
       },
       "lunch": {
         "rawText": "おろしポン酢豚丼\nブロッコリーのオーロラ和え\n味噌汁",
@@ -609,7 +612,8 @@
             "lineIndex": 4,
             "confidence": 0.83228
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0005_2026-07-27_2026-08-02/2026-10-04-breakfast.png"
       },
       "lunch": {
         "rawText": "ごはん\nえびチリ\nもやしとじゃこのチーズソテー\n中華スープ",

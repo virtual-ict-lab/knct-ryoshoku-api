@@ -406,7 +406,8 @@
             "lineIndex": 9,
             "confidence": 0.41311
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0011_2026-11-09_2026-11-15/2026-11-11-breakfast.png"
       },
       "lunch": {
         "rawText": "麻婆丼\n切千大根中華サラダ\nワカメスープ",
@@ -496,7 +497,8 @@
             "lineIndex": 6,
             "confidence": 0.70087
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0011_2026-11-09_2026-11-15/2026-11-11-dinner.png"
       }
     },
     {
@@ -939,7 +941,8 @@
             "lineIndex": 4,
             "confidence": 0.59113
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0011_2026-11-09_2026-11-15/2026-11-14-dinner.png"
       }
     },
     {

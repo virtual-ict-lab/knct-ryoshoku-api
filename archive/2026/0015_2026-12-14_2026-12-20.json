@@ -94,7 +94,8 @@
             "lineIndex": 9,
             "confidence": 0.30801
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0015_2026-12-14_2026-12-20/2026-12-14-breakfast.png"
       },
       "lunch": {
         "rawText": "カレーうどん\nごはん\n胡瓜とカニカマのおろし合え\nマーマレードヨーグルト",
@@ -255,7 +256,8 @@
             "lineIndex": 3,
             "confidence": 0.42742
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0015_2026-12-14_2026-12-20/2026-12-15-breakfast.png"
       },
       "lunch": {
         "rawText": "高菜チャーハン\nオーロラサラダ\n味噌汁\n心",
@@ -295,7 +297,8 @@
             "lineIndex": 3,
             "confidence": 0.14342
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0015_2026-12-14_2026-12-20/2026-12-15-lunch.png"
       },
       "dinner": {
         "rawText": "vMAvV\nIVVVVV\nバイキン\nグ",
@@ -341,7 +344,8 @@
             "lineIndex": 1,
             "confidence": 0.45284
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0015_2026-12-14_2026-12-20/2026-12-15-dinner.png"
       }
     },
     {
@@ -444,7 +448,8 @@
             "lineIndex": 11,
             "confidence": 0.11002
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0015_2026-12-14_2026-12-20/2026-12-16-breakfast.png"
       },
       "lunch": {
         "rawText": "海鮮塩焼きそば\nごはん\n炒り豆腐\nバナナ",
@@ -605,7 +610,8 @@
             "lineIndex": 9,
             "confidence": 0.14506
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0015_2026-12-14_2026-12-20/2026-12-17-breakfast.png"
       },
       "lunch": {
         "rawText": "とんかつだし茶漬け\n野菜の甘酢和え\nたぬき汁\n1",
@@ -645,7 +651,8 @@
             "lineIndex": 3,
             "confidence": 0.12311
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0015_2026-12-14_2026-12-20/2026-12-17-lunch.png"
       },
       "dinner": {
         "rawText": "ごはん\n德\n牛肉の柳川煮\n切干大根のポン酢和え\n味噌汁",
@@ -691,7 +698,8 @@
             "lineIndex": 1,
             "confidence": 0.07318
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0015_2026-12-14_2026-12-20/2026-12-17-dinner.png"
       }
     },
     {
@@ -814,7 +822,8 @@
             "lineIndex": 2,
             "confidence": 0.62371
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0015_2026-12-14_2026-12-20/2026-12-18-lunch.png"
       },
       "dinner": {
         "rawText": "ごはん\n鶏肉とさつま芋の甘酢炒め\nハムカツ\n味噌汁",

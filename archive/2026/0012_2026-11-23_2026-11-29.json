@@ -158,7 +158,8 @@
             "lineIndex": 4,
             "confidence": 0.38793
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0012_2026-11-23_2026-11-29/2026-11-23-dinner.png"
       }
     },
     {
@@ -637,7 +638,8 @@
             "lineIndex": 5,
             "confidence": 0.42764
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0012_2026-11-23_2026-11-29/2026-11-26-dinner.png"
       }
     },
     {
@@ -889,7 +891,8 @@
             "lineIndex": 1,
             "confidence": 0.84815
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0012_2026-11-23_2026-11-29/2026-11-28-lunch.png"
       },
       "dinner": {
         "rawText": "ごはん\n牛肉のすき煮\n野菜の卵とじ\n中華スープ\n@Gio",
@@ -935,7 +938,8 @@
             "lineIndex": 4,
             "confidence": 0.34731
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0012_2026-11-23_2026-11-29/2026-11-28-dinner.png"
       }
     },
     {
@@ -1090,7 +1094,8 @@
             "lineIndex": 4,
             "confidence": 0.76908
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0012_2026-11-23_2026-11-29/2026-11-29-dinner.png"
       }
     }
   ],

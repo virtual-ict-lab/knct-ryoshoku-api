@@ -114,7 +114,8 @@
             "lineIndex": 1,
             "confidence": 0.50519
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0016_2026-12-21_2026-12-25/2026-12-21-lunch.png"
       },
       "dinner": {
         "rawText": "鮭のヤシニョム焼き\n[B]\n白身魚のフリッター\n共通料理\n麦ごはん\nつけあわせ\nほうれん草とろろかけ\n具だくさん汁",
@@ -255,7 +256,8 @@
             "lineIndex": 2,
             "confidence": 0.82389
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0016_2026-12-21_2026-12-25/2026-12-22-breakfast.png"
       },
       "lunch": {
         "rawText": "麻婆麺\nはん\n恭\n券\nみかん",
@@ -307,7 +309,8 @@
             "lineIndex": 3,
             "confidence": 0.4429
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0016_2026-12-21_2026-12-25/2026-12-22-lunch.png"
       },
       "dinner": {
         "rawText": "ごはん\nかつとじ煮\n大根と水菜サラダ\n味噌汁",
@@ -436,7 +439,8 @@
             "lineIndex": 3,
             "confidence": 0.8448
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0016_2026-12-21_2026-12-25/2026-12-23-breakfast.png"
       },
       "lunch": {
         "rawText": "かぼちゃチキンカレー",
@@ -514,7 +518,8 @@
             "lineIndex": 6,
             "confidence": 0.54131
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0016_2026-12-21_2026-12-25/2026-12-23-dinner.png"
       }
     },
     {
@@ -663,7 +668,8 @@
             "lineIndex": 3,
             "confidence": 0.8497
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0016_2026-12-21_2026-12-25/2026-12-24-dinner.png"
       }
     },
     {
@@ -754,7 +760,8 @@
             "lineIndex": 2,
             "confidence": 0.8044
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0016_2026-12-21_2026-12-25/2026-12-25-breakfast.png"
       },
       "lunch": {
         "rawText": "チ\nヨ",

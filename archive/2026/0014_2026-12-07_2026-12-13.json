@@ -561,7 +561,8 @@
             "lineIndex": 2,
             "confidence": 0.50973
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0014_2026-12-07_2026-12-13/2026-12-10-lunch.png"
       },
       "dinner": {
         "rawText": "ごはん\nポークアップルソテー\nつけあわせ\nかぼちゃのマスタードマヨサラダ\nコンソメスープ",
@@ -819,7 +820,8 @@
             "lineIndex": 0,
             "confidence": 0.83775
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0014_2026-12-07_2026-12-13/2026-12-12-breakfast.png"
       },
       "lunch": {
         "rawText": "ごはん\n2\nポークチャップ\nほうれん草の白和え\n味噌汁",
@@ -865,7 +867,8 @@
             "lineIndex": 1,
             "confidence": 0.3374
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0014_2026-12-07_2026-12-13/2026-12-12-lunch.png"
       },
       "dinner": {
         "rawText": "ごはん\n八宝菜\n切干大根中華サラダ\n中華スープ",
@@ -988,7 +991,8 @@
             "lineIndex": 1,
             "confidence": 0.43481
           }
-        ]
+        ],
+        "issueImage": "archive/2026/0014_2026-12-07_2026-12-13/2026-12-13-breakfast.png"
       },
       "lunch": {
         "rawText": "ごはん\n親子煮\nキャベツの甘酢和え\n清汁",
