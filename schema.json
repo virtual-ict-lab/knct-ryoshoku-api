@@ -127,6 +127,11 @@
           "type": "array",
           "items": { "type": "string" },
           "description": "issuesと同じ件数・順序の日本語説明。説明内のスコアのみ小数点以下2桁に丸めます。数値フィールドのconfidenceは丸めません。"
+        },
+        "issueImage": {
+          "type": "string",
+          "pattern": "^archive/.+\\.png$",
+          "description": "確認が必要な食事について、PDFの該当セルを切り出したPNGの公開ルートからの相対パス。low_confidenceの行を赤、needs_reviewの行を橙の枠で囲みます。empty_resultの場合は枠を付けません。issuesが空の場合、画像を生成できなかった場合、手動ocrコマンドの出力では省略します。"
         }
       },
       "examples": [

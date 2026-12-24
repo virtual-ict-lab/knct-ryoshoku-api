@@ -17,6 +17,7 @@ from ryoshoku_ocr.config import PROJECT_ROOT
 from ryoshoku_ocr.menu import require, valid_date, validate_cache
 from ryoshoku_ocr.store import atomic_json
 from .archive import Archive, archive_path, select_menus
+from .issue_images import add_issue_images
 
 log = logging.getLogger('api.publish')
 
@@ -60,10 +61,6 @@ def publish(config, *, today=None, instant=None):
     selection = select_menus(state['menus'], today)
     # Validate every snapshot before touching the active publication.
     menus = {entry['sha256']: archive.menu(entry) for entry in state['menus']}
-    preferred = [entry for entry in state['menus'] if entry['preferred']]
-    weeks = [menus[entry['sha256']] for entry in sorted(preferred, key=lambda e:e['start_date'], reverse=True)[:32]]
-    api = validate_cache({'schemaVersion': 1, 'weeks': weeks})
-    api.update(sourceUrl=state['source_url'], publishedForDate=today, current=metadata(selection['current']), upcoming=metadata(selection['upcoming']))
     latest = next((e for e in state['menus'] if e['sha256'] == state.get('latest_pdf_hash')), None)
     require(latest is not None, 'Latest official PDF is missing from archive')
     index = {**state, 'latest_pdf_path': 'latest.pdf', 'latest_week_start': latest['start_date'], 'latest_week_end': latest['end_date']}
@@ -84,6 +81,7 @@ def publish(config, *, today=None, instant=None):
             target = staging / str(archive_path(entry['path']))
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(archive.snapshot(entry['sha256']) / 'source.pdf', target)
+            menus[entry['sha256']] = add_issue_images(menus[entry['sha256']], archive.snapshot(entry['sha256']), entry['path'], staging)
             atomic_json(target.with_suffix('.json'), menus[entry['sha256']])
         if selection['current'] is not None:
             shutil.copyfile(archive.snapshot(selection['current']['sha256']) / 'source.pdf', staging / 'kondate.pdf')
@@ -91,6 +89,10 @@ def publish(config, *, today=None, instant=None):
                 with pdf.pages[0].to_image(resolution=300, antialias=True).original as image:
                     image.save(staging / 'kondate.png', format='PNG', dpi=(300, 300))
         shutil.copyfile(archive.snapshot(latest['sha256']) / 'source.pdf', staging / 'latest.pdf')
+        preferred = [entry for entry in state['menus'] if entry['preferred']]
+        weeks = [menus[entry['sha256']] for entry in sorted(preferred, key=lambda e:e['start_date'], reverse=True)[:32]]
+        api = validate_cache({'schemaVersion': 1, 'weeks': weeks})
+        api.update(sourceUrl=state['source_url'], publishedForDate=today, current=metadata(selection['current']), upcoming=metadata(selection['upcoming']))
         atomic_json(staging / 'kondate.json', api)
         atomic_json(staging / 'state.json', index)
         generation = generations / uuid.uuid4().hex

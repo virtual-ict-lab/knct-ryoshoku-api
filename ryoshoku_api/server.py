@@ -20,7 +20,7 @@ def create_server(config, *, host=None, port=None):
                 self.send_error(404)
                 return
             relative = name.lstrip('/') or 'index.html'
-            allowed = relative in ('index.html', 'page.mjs', 'menu.mjs', 'kondate.pdf', 'kondate.png', 'kondate.json', 'state.json', 'latest.pdf') or relative.startswith('archive/') and PurePosixPath(relative).suffix in ('.pdf', '.json')
+            allowed = relative in ('index.html', 'page.mjs', 'menu.mjs', 'kondate.pdf', 'kondate.png', 'kondate.json', 'state.json', 'latest.pdf') or relative.startswith('archive/') and PurePosixPath(relative).suffix in ('.pdf', '.json', '.png')
             if not allowed:
                 self.send_error(404)
                 return

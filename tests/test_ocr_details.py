@@ -127,8 +127,12 @@ def test_publish_upgrades_saved_ocr_without_changing_source_or_processing_time(t
     assert (directory / 'source.pdf').read_bytes() == pdf_bytes(b'%PDF-existing')
     assert archive.path.read_bytes() == state_before
     saved = path.read_bytes()
-    assert json.loads(saved) == menu
     assert json.loads((config.public_dir / api['current']['json']).read_text()) == menu
+    # Captures exist only in the publication, not in the saved snapshot.
+    for day in menu['days']:
+        for name in ('breakfast', 'lunch', 'dinner'):
+            day[name].pop('issueImage', None)
+    assert json.loads(saved) == menu
     mtime = path.stat().st_mtime_ns
     publish(config, today='2026-10-17')
     assert path.read_bytes() == saved

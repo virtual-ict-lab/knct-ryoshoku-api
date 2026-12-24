@@ -4,6 +4,8 @@
 """Find menu cells using PDF rules, never fixed pixels or equal-width columns."""
 from dataclasses import dataclass
 
+OCR_DPI = 240
+
 @dataclass(frozen=True)
 class Cell:
     column: int
@@ -26,6 +28,10 @@ def clustered(values, tolerance=1.0):
         else:
             groups.append([value])
     return [sum(g) / len(g) for g in groups]
+
+
+def render_cell(page, bbox, dpi=OCR_DPI):
+    return page.crop(bbox).to_image(resolution=dpi).original.convert('RGB')
 
 
 def detect_layout(page) -> Layout:
