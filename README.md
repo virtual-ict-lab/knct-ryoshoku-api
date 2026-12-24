@@ -7,6 +7,7 @@ It is totally crazy that the dorm cafeteria menu at KNCT is just a PDF! So we bu
 - KNCT updates the PDF for the next week over the weekend, but we keep the current PDF until Monday!
 - Want to view it as a PNG instead of a PDF? No problem, enjoy a 300 DPI dorm menu image at `kondate.png`.
 - Need structured JSON? You got it! It is powered by GitHub Actions, so feel free to use it however you like with zero restrictions. Just send a `GET` request to `kondate.json`. We even included accuracy info for you. Enjoy!
+- Not sure about an OCR result? Meals that need review come with an `issueImage`, a capture of the PDF cell with the uncertain lines outlined.
 
 ## Requirements
 

@@ -9,11 +9,11 @@ from pathlib import Path
 import sys
 import traceback
 import pdfplumber
-from .layout import detect_layout
+from .layout import OCR_DPI, detect_layout, render_cell
 from .engine import OcrEngine
 
 
-def transcribe_pdf(path, engine, dpi=240, debug_dir=None):
+def transcribe_pdf(path, engine, dpi=OCR_DPI, debug_dir=None):
     with pdfplumber.open(path) as pdf:
         if len(pdf.pages) != 1:
             raise ValueError('Expected a single-page weekly menu PDF')
@@ -25,7 +25,7 @@ def transcribe_pdf(path, engine, dpi=240, debug_dir=None):
             header = '\n'.join(line['text'] for line in engine.read(image))
         cells = []
         for cell in layout.cells:
-            image = page.crop(cell.bbox).to_image(resolution=dpi).original.convert('RGB')
+            image = render_cell(page, cell.bbox, dpi)
             lines = engine.read(image)
             cells.append(dict(column=cell.column, meal=cell.meal, bbox=cell.bbox, lines=lines))
             if debug_dir:
